@@ -4,7 +4,7 @@ var CONFIG = {
   name: "Youssef",
   greetName: "Youssef",
   coverTitle: "OUR|MEMORIES",   // عنوان الغلاف (إنجليزي) و | يعني سطر جديد
-  song: "song.mp3",
+  song: "ScreenRecording_12-20-2026 17-10-32_1.m4a",
   photos: [
     "photo1.jpg",
     "photo2.jpg",
